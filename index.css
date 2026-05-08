@@ -469,11 +469,14 @@ footer {
     }
 
     .hero {
-        height: 400px;
+        min-height: 420px;
+        height: auto;
+        padding: 70px 18px;
     }
 
     .hero h1 {
         font-size: 36px;
+        line-height: 1.1;
     }
 
     .hero p {
@@ -498,5 +501,53 @@ footer {
         margin-right: 0;
         margin-bottom: 30px;
         width: 100%;
+    }
+}
+
+@media (max-width: 520px) {
+    .hero {
+        min-height: 360px;
+        padding: 54px 16px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+        margin-bottom: 22px;
+    }
+
+    .cta-button {
+        width: 100%;
+        max-width: 240px;
+        padding: 13px 18px;
+    }
+
+    .promo-banner {
+        font-size: 14px;
+        padding: 12px 0;
+    }
+
+    .featured-products,
+    .categories {
+        padding: 34px 0;
+    }
+
+    .featured-products h2,
+    .categories h2 {
+        font-size: 28px;
+        margin-bottom: 28px;
+    }
+
+    .category-item {
+        width: 100%;
+    }
+
+    .category-item img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
     }
 }

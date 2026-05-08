@@ -398,6 +398,7 @@ footer {
     .auth-wrapper {
         padding: 30px;
         margin: 0 15px; /* Add some horizontal margin */
+        max-width: 100%;
     }
 
     .auth-header h2 {
@@ -417,5 +418,32 @@ footer {
         flex-direction: column;
         align-items: center;
         text-align: center;
+    }
+}
+
+@media (max-width: 520px) {
+    .auth-container {
+        min-height: auto;
+        padding: 28px 0;
+    }
+
+    .auth-wrapper {
+        padding: 24px 18px;
+        margin: 0;
+    }
+
+    .auth-header h2 {
+        font-size: 24px;
+    }
+
+    .form-options {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .social-btn {
+        justify-content: center;
+        box-sizing: border-box;
     }
 }

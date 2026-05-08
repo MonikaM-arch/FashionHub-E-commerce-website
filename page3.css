@@ -571,6 +571,20 @@ footer {
         gap: 15px;
     }
 
+    .variant-selectors .selector {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .variant-selectors label {
+        margin-right: 0;
+    }
+
+    .variant-selectors select {
+        width: 100%;
+    }
+
     .tab-buttons {
         justify-content: center;
         flex-wrap: wrap;
@@ -597,4 +611,34 @@ footer {
 @keyframes fadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
+}
+
+@media (max-width: 520px) {
+    .product-detail-section {
+        padding: 30px 0;
+        gap: 22px;
+    }
+
+    .main-image img {
+        width: 100%;
+        height: auto;
+        max-height: 320px;
+    }
+
+    .product-info h1 {
+        font-size: 24px;
+    }
+
+    .quantity-selector {
+        flex-wrap: wrap;
+    }
+
+    .add-to-cart-btn {
+        padding: 13px 18px;
+        font-size: 16px;
+    }
+
+    .tab-content .tab-pane {
+        padding: 14px 0;
+    }
 }

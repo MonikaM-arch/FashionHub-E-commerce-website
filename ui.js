@@ -426,6 +426,54 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  function setupMobileHeader() {
+    document.querySelectorAll('header').forEach((header, index) => {
+      const container = header.querySelector('.container');
+      const nav = header.querySelector('nav');
+      if (!container || !nav || container.querySelector('.mobile-menu-toggle')) return;
+
+      const menuId = nav.id || `mobile-menu-${index + 1}`;
+      nav.id = menuId;
+
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'mobile-menu-toggle';
+      toggle.setAttribute('aria-label', 'Open menu');
+      toggle.setAttribute('aria-controls', menuId);
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.innerHTML = '<span></span><span></span><span></span>';
+      container.appendChild(toggle);
+
+      const closeMenu = () => {
+        header.classList.remove('mobile-nav-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open menu');
+      };
+
+      const toggleMenu = () => {
+        const isOpen = header.classList.toggle('mobile-nav-open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+        toggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+      };
+
+      toggle.addEventListener('click', toggleMenu);
+
+      header.querySelectorAll('nav a, .header-icons a').forEach((link) => {
+        link.addEventListener('click', closeMenu);
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') closeMenu();
+      });
+
+      document.addEventListener('click', (event) => {
+        if (!header.classList.contains('mobile-nav-open')) return;
+        if (header.contains(event.target)) return;
+        closeMenu();
+      });
+    });
+  }
+
   // Initial paint
   updateCartBadges();
   // Remove the old label if it exists from previous version
@@ -435,6 +483,7 @@ document.addEventListener('DOMContentLoaded', () => {
   setupProductSelection();
   setupFooterInfoLinks();
   setupSocialLinks();
+  setupMobileHeader();
 
   // Make cart icon navigate to cart page (works even if it's not wrapped in a link)
   document.querySelectorAll('.cart-icon').forEach((el) => {

@@ -327,3 +327,46 @@ body.theme-dark .secondary-action {
         grid-template-columns: 1fr 1fr;
     }
 }
+
+@media (max-width: 520px) {
+    .success-page {
+        padding: 30px 0;
+    }
+
+    .success-card {
+        padding: 18px;
+        gap: 22px;
+    }
+
+    .success-visual,
+    .success-visual img {
+        min-height: 220px;
+    }
+
+    .success-check {
+        width: 58px;
+        height: 58px;
+        right: 16px;
+        bottom: 16px;
+        font-size: 26px;
+        border-width: 4px;
+    }
+
+    .success-content h1 {
+        font-size: 28px;
+    }
+
+    .success-details,
+    .ordered-products {
+        grid-template-columns: 1fr;
+    }
+
+    .delivery-box {
+        flex-direction: column;
+    }
+
+    .primary-action,
+    .secondary-action {
+        width: 100%;
+    }
+}

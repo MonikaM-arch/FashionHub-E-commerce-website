@@ -301,6 +301,7 @@ body.theme-dark .checkout-grand-total {
 @media (max-width: 850px) {
     .checkout-page {
         grid-template-columns: 1fr;
+        padding: 30px 0;
     }
 
     .checkout-summary {
@@ -316,5 +317,43 @@ body.theme-dark .checkout-grand-total {
 
     .checkout-form-panel {
         padding: 24px;
+    }
+}
+
+@media (max-width: 520px) {
+    .checkout-form-panel,
+    .checkout-summary {
+        padding: 18px;
+    }
+
+    .checkout-title {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .checkout-step {
+        width: 36px;
+        height: 36px;
+    }
+
+    .checkout-title h1 {
+        font-size: 24px;
+    }
+
+    .checkout-item {
+        grid-template-columns: 54px minmax(0, 1fr);
+    }
+
+    .checkout-item strong {
+        grid-column: 1 / -1;
+        justify-self: end;
+    }
+
+    .checkout-total-row {
+        font-size: 15px;
+    }
+
+    .checkout-grand-total {
+        align-items: center;
     }
 }

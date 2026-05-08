@@ -534,6 +534,7 @@ footer {
 @media (max-width: 992px) {
     main.container {
         flex-direction: column;
+        padding: 28px 0;
     }
 
     .filters {
@@ -575,6 +576,7 @@ footer {
     .sort-and-view {
         flex-direction: column;
         gap: 15px;
+        align-items: stretch;
     }
 
     .sort-dropdown, .view-options {
@@ -616,5 +618,40 @@ footer {
         margin-right: 0;
         margin-bottom: 30px;
         width: 100%;
+    }
+}
+
+@media (max-width: 520px) {
+    main.container {
+        gap: 20px;
+        padding: 22px 0;
+    }
+
+    .filters {
+        padding: 16px;
+        margin-bottom: 10px;
+    }
+
+    .filter-group {
+        margin-bottom: 22px;
+    }
+
+    .sort-dropdown label {
+        display: block;
+        margin: 0 0 8px;
+    }
+
+    .product-card {
+        padding: 16px;
+    }
+
+    .product-card img,
+    .product-list-view .product-card img {
+        height: 220px;
+    }
+
+    .pagination {
+        gap: 8px;
+        flex-wrap: wrap;
     }
 }
