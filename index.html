@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion E-commerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark" aria-hidden="true">
+                        <!-- Simple inline logo (shopping bag) -->
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 8V7a5 5 0 0 1 10 0v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M6.2 8h11.6c.6 0 1.1.4 1.2 1l1 11c.1.7-.5 1.3-1.2 1.3H5.2c-.7 0-1.3-.6-1.2-1.3l1-11c.1-.6.6-1 1.2-1Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span>FashionHub</span>
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listing.html">Products</a></li>
+                    <li><a href="order-success.html">Orders</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <input type="text" placeholder="Search...">
+                <i class="fas fa-search"></i>
+                <span class="cart-icon" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" data-cart-count hidden>0</span>
+                </span>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="page5.html">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-banner">
+            <div class="hero-content">
+                <h1>Elevate Your Style</h1>
+                <p>Discover the latest trends in fashion.</p>
+                <button class="cta-button"><a href="listing.html">Shop Now</a></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section class="promo-banner">
+        <div class="container">
+            <p>Free Shipping on orders above ₹499!</p>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="container">
+            <h2>Featured Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="tshirt.jfif">
+                    <h3>Stylish T-Shirt</h3>
+                    <p class="price">₹799</p>
+                    <button class="add-to-cart" data-product-id="101">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="denimjean.jfif" alt="Product 2">
+                    <h3>Denim Jeans</h3>
+                    <p class="price">₹1299</p>
+                    <button class="add-to-cart" data-product-id="102">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="summerdress.jfif" alt="Product 3">
+                    <h3>Summer Dress</h3>
+                    <p class="price">₹1999</p>
+                    <button class="add-to-cart" data-product-id="103">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="leatherjacket.jfif" alt="Product 4">
+                    <h3>Leather Jacket</h3>
+                    <p class="price">₹4599</p>
+                    <button class="add-to-cart" data-product-id="104">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="sneakers.jfif" alt="Product 5">
+                    <h3>Sneakers</h3>
+                    <p class="price">₹2499</p>
+                    <button class="add-to-cart" data-product-id="105">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="handbag.jfif" alt="Product 6">
+                    <h3>Handbag</h3>
+                    <p class="price">₹799</p>
+                    <button class="add-to-cart" data-product-id="106">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Section -->
+    <section class="categories">
+        <div class="container">
+            <h2>Shop by Categories</h2>
+            <div class="category-grid">
+                <a href="page6.html" class="category-item">
+                    <img src="men.jfif" alt="Men's Fashion">
+                    <h3>Men</h3>
+                </a>
+                <a href="page7.html" class="category-item">
+                    <img src="womens.jfif" alt="Women's Fashion">
+                    <h3>Women</h3>
+                </a>
+                <a href="page8.html" class="category-item">
+                    <img src="kids.jfif" alt="Kids' Fashion">
+                    <h3>Kids</h3>
+                </a>
+                <a href="page9.html" class="category-item">
+                    <img src="accessories.jfif" alt="Accessories">
+                    <h3>Accessories</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h3>Contact Us</h3>
+                    <p>123 Fashion Street, Style City</p>
+                    <p>Email: info@fashionhub.com</p>
+                    <p>Phone: +1 234 567 890</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FashionHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Font Awesome for Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="theme.js"></script>
+    <script src="ui.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

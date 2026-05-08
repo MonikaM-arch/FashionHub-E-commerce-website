@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - FashionHub</title>
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="checkout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 8V7a5 5 0 0 1 10 0v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M6.2 8h11.6c.6 0 1.1.4 1.2 1l1 11c.1.7-.5 1.3-1.2 1.3H5.2c-.7 0-1.3-.6-1.2-1.3l1-11c.1-.6.6-1 1.2-1Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span>FashionHub</span>
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listing.html">Products</a></li>
+                    <li><a href="order-success.html">Orders</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <input type="text" placeholder="Search...">
+                <i class="fas fa-search"></i>
+                <span class="cart-icon" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" data-cart-count hidden>0</span>
+                </span>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="page5.html">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container checkout-page">
+        <section class="checkout-form-panel">
+            <div class="checkout-title">
+                <span class="checkout-step">1</span>
+                <div>
+                    <h1>Checkout</h1>
+                    <p>Enter your delivery and payment details to place the order.</p>
+                </div>
+            </div>
+
+            <form id="checkout-form" novalidate>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="firstName" autocomplete="given-name">
+                        <span class="error-message" id="first-name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="lastName" autocomplete="family-name">
+                        <span class="error-message" id="last-name-error"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address" rows="4" autocomplete="street-address"></textarea>
+                    <span class="error-message" id="address-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="payment-method">Payment Method</label>
+                    <select id="payment-method" name="paymentMethod">
+                        <option value="">Select payment method</option>
+                        <option value="Cash on Delivery">Cash on Delivery</option>
+                        <option value="UPI">UPI</option>
+                        <option value="Credit / Debit Card">Credit / Debit Card</option>
+                        <option value="Net Banking">Net Banking</option>
+                    </select>
+                    <span class="error-message" id="payment-method-error"></span>
+                </div>
+
+                <button type="submit" class="place-order-btn">
+                    <i class="fas fa-lock" aria-hidden="true"></i>
+                    Place Order
+                </button>
+            </form>
+        </section>
+
+        <aside class="checkout-summary">
+            <h2>Order Summary</h2>
+            <div class="checkout-items" id="checkout-items"></div>
+            <div class="checkout-total-row">
+                <span>Subtotal</span>
+                <strong id="checkout-subtotal">₹0</strong>
+            </div>
+            <div class="checkout-total-row">
+                <span>Discount</span>
+                <strong id="checkout-discount">₹0</strong>
+            </div>
+            <div class="checkout-total-row checkout-grand-total">
+                <span>Total</span>
+                <strong id="checkout-total">₹0</strong>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 FashionHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="theme.js"></script>
+    <script src="ui.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>

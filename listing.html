@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing - FashionHub</title>
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="listing.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar (Consistent with Page 1) -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 8V7a5 5 0 0 1 10 0v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M6.2 8h11.6c.6 0 1.1.4 1.2 1l1 11c.1.7-.5 1.3-1.2 1.3H5.2c-.7 0-1.3-.6-1.2-1.3l1-11c.1-.6.6-1 1.2-1Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span>FashionHub</span>
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listing.html">Products</a></li>
+                    <li><a href="order-success.html">Orders</a></li>
+                   
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <input type="text" placeholder="Search...">
+                <i class="fas fa-search"></i>
+                <span class="cart-icon" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" data-cart-count hidden>0</span>
+                </span>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="page5.html">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container">
+        <aside class="filters">
+            <h2>Filters</h2>
+
+            <div class="filter-group">
+                <h3>Category</h3>
+                <ul>
+                    <li><input type="checkbox" id="cat-tshirts" name="category" value="tshirts"><label for="cat-tshirts"> T-Shirts</label></li>
+                    <li><input type="checkbox" id="cat-jeans" name="category" value="jeans"><label for="cat-jeans"> Jeans</label></li>
+                    <li><input type="checkbox" id="cat-dresses" name="category" value="dresses"><label for="cat-dresses"> Dresses</label></li>
+                    <li><input type="checkbox" id="cat-jackets" name="category" value="jackets"><label for="cat-jackets"> Jackets</label></li>
+                    <li><input type="checkbox" id="cat-sneakers" name="category" value="sneakers"><label for="cat-sneakers"> Sneakers</label></li>
+                    <li><input type="checkbox" id="cat-handbags" name="category" value="handbags"><label for="cat-handbags"> Handbags</label></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h3>Price Range</h3>
+                <div class="price-slider">
+                    <input type="range" min="0" max="5000" value="2500" id="price-min">
+                    <span id="price-value">₹2500</span>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h3>Rating</h3>
+                <div class="rating-filter">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (4.5+)
+                    <input type="radio" name="rating" value="4.5">
+                </div>
+                <div class="rating-filter">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (4.0+)
+                    <input type="radio" name="rating" value="4.0">
+                </div>
+                <div class="rating-filter">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (3.5+)
+                    <input type="radio" name="rating" value="3.5">
+                </div>
+                <div class="rating-filter">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i> (3.0+)
+                    <input type="radio" name="rating" value="3.0">
+                </div>
+            </div>
+
+            <button class="apply-filters-btn">Apply Filters</button>
+            <button class="clear-filters-btn">Clear Filters</button>
+        </aside>
+
+        <section class="product-listing">
+            <div class="sort-and-view">
+                <div class="sort-dropdown">
+                    <label for="sort-by">Sort by:</label>
+                    <select id="sort-by">
+                        <option value="popularity">Popularity</option>
+                        <option value="newest">Newest</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                    </select>
+                </div>
+                <div class="view-options">
+                    <i class="fas fa-th view-grid active" data-view="grid"></i>
+                    <i class="fas fa-list view-list" data-view="list"></i>
+                </div>
+            </div>
+
+            <div id="products-container" class="product-grid">
+                <!-- Product cards will be loaded here by JavaScript -->
+            </div>
+
+            <!-- Empty State UI -->
+            <div id="empty-state" class="empty-state" style="display: none;">
+                <h2>No Products Found</h2>
+                <p>Try adjusting your filters or search terms.</p>
+                <img src="https://via.placeholder.com/200x200/f0f0f0/333333?text=No+Results" alt="No products found">
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button id="prev-page" disabled>Previous</button>
+                <span id="page-info">Page 1 of 1</span>
+                <button id="next-page">Next</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Consistent with Page 1) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h3>Contact Us</h3>
+                    <p>123 Fashion Street, Style City</p>
+                    <p>Email: info@fashionhub.com</p>
+                    <p>Phone: +1 234 567 890</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FashionHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="theme.js"></script>
+    <script src="ui.js"></script>
+    <script src="listing.js"></script>
+</body>
+</html>

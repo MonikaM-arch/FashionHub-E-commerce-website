@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Placed - FashionHub</title>
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="order-success.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 8V7a5 5 0 0 1 10 0v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M6.2 8h11.6c.6 0 1.1.4 1.2 1l1 11c.1.7-.5 1.3-1.2 1.3H5.2c-.7 0-1.3-.6-1.2-1.3l1-11c.1-.6.6-1 1.2-1Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span>FashionHub</span>
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listing.html">Products</a></li>
+                    <li><a href="order-success.html">Orders</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <input type="text" placeholder="Search...">
+                <i class="fas fa-search"></i>
+                <span class="cart-icon" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" data-cart-count hidden>0</span>
+                </span>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="page5.html">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container success-page">
+        <section class="success-card">
+            <div class="success-visual">
+                <img src="bgimg.avif" alt="Order placed confirmation">
+                <span class="success-check"><i class="fas fa-check" aria-hidden="true"></i></span>
+            </div>
+            <div class="success-content">
+                <p class="success-kicker">Order confirmed</p>
+                <h1>Your order is placed!</h1>
+                <p class="success-copy">Thanks for shopping with FashionHub. Your items are being packed and will be prepared for delivery.</p>
+                <div class="success-details">
+                    <div>
+                        <span>Order ID</span>
+                        <strong id="order-id">FH00000000</strong>
+                    </div>
+                    <div>
+                        <span>Payment</span>
+                        <strong id="order-payment">-</strong>
+                    </div>
+                    <div>
+                        <span>Total Paid</span>
+                        <strong id="order-total">₹0</strong>
+                    </div>
+                </div>
+                <div class="delivery-box">
+                    <i class="fas fa-truck-fast" aria-hidden="true"></i>
+                    <div>
+                        <strong>Arriving soon</strong>
+                        <p id="delivery-address">Delivery address will appear here.</p>
+                    </div>
+                </div>
+                <div class="ordered-products" id="ordered-products"></div>
+                <div class="success-actions">
+                    <a href="listing.html" class="primary-action">Continue Shopping</a>
+                    <a href="index.html" class="secondary-action">Back to Home</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 FashionHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="theme.js"></script>
+    <script src="ui.js"></script>
+    <script src="order-success.js"></script>
+</body>
+</html>

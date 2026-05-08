@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - FashionHub</title>
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="page4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar (Consistent with Previous Pages) -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 8V7a5 5 0 0 1 10 0v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M6.2 8h11.6c.6 0 1.1.4 1.2 1l1 11c.1.7-.5 1.3-1.2 1.3H5.2c-.7 0-1.3-.6-1.2-1.3l1-11c.1-.6.6-1 1.2-1Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span>FashionHub</span>
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listing.html">Products</a></li>
+                    <li><a href="order-success.html">Orders</a></li>
+                   
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <input type="text" placeholder="Search...">
+                <i class="fas fa-search"></i>
+                <span class="cart-icon" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" data-cart-count hidden>0</span>
+                </span>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="#">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Cart Content -->
+    <main class="container cart-page">
+        <div class="cart-hero">
+            <div>
+                <h1>Your Shopping Cart</h1>
+                <p>Review your picks, apply your promo, and keep your style edit moving.</p>
+            </div>
+            <img class="cart-main-image" src="addtocart.jpeg" alt="Shopping cart with selected products">
+        </div>
+
+        <div id="cart-container">
+            <!-- Cart items will be loaded here by JavaScript -->
+            <div id="cart-items"></div>
+
+            <!-- Empty Cart State (Initially hidden) -->
+            <div id="empty-cart-message" class="empty-cart" style="display: none;">
+                <p>Your cart is currently empty.</p>
+                <a href="listing.html" class="continue-shopping-btn">Continue Shopping</a>
+            </div>
+        </div>
+
+        <aside class="order-summary">
+            <h2>Order Summary</h2>
+            <div class="summary-item">
+                <span>Subtotal:</span>
+                <span id="subtotal-amount">₹0.00</span>
+            </div>
+            <div class="summary-item">
+                <span>Discount:</span>
+                <span id="discount-amount">₹0.00</span>
+            </div>
+            <div class="summary-item promo-code-section">
+                <label for="promo-code">Promo Code:</label>
+                <input type="text" id="promo-code" placeholder="Enter code">
+                <button id="apply-promo-btn">Apply</button>
+            </div>
+            <p class="promo-hint">Use <strong>monika50</strong> for 50% off your cart value.</p>
+            <div class="summary-item total">
+                <span>Total:</span>
+                <span id="total-amount">₹0.00</span>
+            </div>
+            <button id="proceed-to-checkout-btn" disabled>Proceed to Checkout</button>
+        </aside>
+    </main>
+
+    <!-- Footer (Consistent with Previous Pages) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h3>Contact Us</h3>
+                    <p>123 Fashion Street, Style City</p>
+                    <p>Email: info@fashionhub.com</p>
+                    <p>Phone: +1 234 567 890</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FashionHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="theme.js"></script>
+    <script src="ui.js"></script>
+    <script src="page4.js"></script>
+</body>
+</html>

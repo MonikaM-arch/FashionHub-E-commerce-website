@@ -1,0 +1,421 @@
+/* General Styles - Inherited from previous pages */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+    background-color: #f4f7f6; /* Light background for auth pages */
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+h1, h2, h3 {
+    margin-bottom: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff; /* Branded link color */
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation Bar Styles (Consistent) */
+header {
+    background-color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #007bff;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+}
+
+.header-icons input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+    border-radius: 4px;
+}
+
+.header-icons i {
+    margin-left: 15px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.header-icons a {
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.theme-toggle {
+    margin-left: 12px;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.06);
+    color: #333;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.theme-toggle:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Dark mode */
+body.theme-dark {
+    background: #0b0f17;
+    color: #e7eaf0;
+}
+
+body.theme-dark header {
+    background-color: rgba(15, 22, 35, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+body.theme-dark .header-icons input[type="text"] {
+    background: #0f1623;
+    color: #e7eaf0;
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+body.theme-dark .auth-wrapper {
+    background-color: #0f1623;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+body.theme-dark .auth-header h2,
+body.theme-dark .form-group label {
+    color: #e7eaf0;
+}
+
+body.theme-dark .auth-header p,
+body.theme-dark .social-login p,
+body.theme-dark .form-options a {
+    color: #c9d2e3;
+}
+
+body.theme-dark .form-group input[type="text"],
+body.theme-dark .form-group input[type="email"],
+body.theme-dark .form-group input[type="password"] {
+    background: #0b0f17;
+    color: #e7eaf0;
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Authentication Container Layout */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 250px); /* Adjust based on header/footer height */
+    padding: 40px 0;
+}
+
+.auth-wrapper {
+    background-color: #fff;
+    padding: 40px 50px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px; /* Max width for the form container */
+    text-align: center;
+}
+
+.auth-header h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.auth-header p {
+    margin-bottom: 30px;
+    font-size: 16px;
+    color: #555;
+}
+
+.auth-header a {
+    font-weight: bold;
+}
+
+/* Form Styles */
+.auth-form {
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left; /* Align labels and inputs to the left */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #444;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    font-size: 16px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.form-options a {
+    color: #6c757d;
+}
+
+.form-options a:hover {
+    color: #007bff;
+    text-decoration: underline;
+}
+
+.auth-button {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 6px;
+    background-color: #ff6f61; /* Branded button color */
+}
+
+.auth-button:hover {
+    background-color: #e65a50;
+}
+
+/* Error Message Styles */
+.error-message {
+    color: #dc3545; /* Red color for errors */
+    font-size: 13px;
+    margin-top: 5px;
+    display: block; /* Ensure it takes space */
+    min-height: 1em; /* Prevent layout shifts when error appears/disappears */
+}
+
+/* Social Login */
+.social-login {
+    margin-top: 30px;
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+}
+
+.social-login p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    color: white; /* Default text color */
+}
+
+.social-btn i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.google-btn {
+    background-color: #db4437;
+}
+.google-btn:hover {
+    background-color: #c0392b;
+}
+
+.facebook-btn {
+    background-color: #1877f2;
+}
+.facebook-btn:hover {
+    background-color: #1464d0;
+}
+
+/* Footer Styles (Consistent) */
+footer {
+    background-color: #222;
+    color: #eee;
+    padding: 40px 0;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.footer-links, .footer-info, .footer-social {
+    flex: 1;
+    min-width: 200px;
+    margin-right: 20px;
+}
+
+.footer-content h3 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer-links ul, .footer-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li, .footer-info ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links a, .footer-info a {
+    color: #ccc;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover, .footer-info a:hover {
+    color: #ff6f61;
+}
+
+.footer-social .social-icons {
+    display: flex;
+}
+
+.footer-social .social-icons a {
+    margin-right: 15px;
+    font-size: 20px;
+    color: #ccc;
+    transition: color 0.3s ease;
+}
+
+.footer-social .social-icons a:hover {
+    color: #ff6f61;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    color: #aaa;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .auth-wrapper {
+        padding: 30px;
+        margin: 0 15px; /* Add some horizontal margin */
+    }
+
+    .auth-header h2 {
+        font-size: 26px;
+    }
+
+    .social-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .social-btn {
+        width: 100%; /* Make social buttons full width */
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}

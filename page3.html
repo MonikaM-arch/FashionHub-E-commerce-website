@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - FashionHub</title>
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="page3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar (Consistent with Previous Pages) -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 8V7a5 5 0 0 1 10 0v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M6.2 8h11.6c.6 0 1.1.4 1.2 1l1 11c.1.7-.5 1.3-1.2 1.3H5.2c-.7 0-1.3-.6-1.2-1.3l1-11c.1-.6.6-1 1.2-1Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span>FashionHub</span>
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listing.html">Products</a></li>
+                    <li><a href="order-success.html">Orders</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <input type="text" placeholder="Search...">
+                <i class="fas fa-search"></i>
+                <span class="cart-icon" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" data-cart-count hidden>0</span>
+                </span>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="#">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Product Detail Section -->
+    <main class="container product-detail-section">
+        <div class="product-gallery">
+            <div class="main-image">
+                <img id="main-product-image" src="https://via.placeholder.com/500x500/f0f0f0/333333?text=Main+Product+Image" alt="Product Image">
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h1 id="product-name">Stylish Cotton T-Shirt</h1>
+            <p class="price" id="product-price">₹799</p>
+            <div class="rating" id="product-rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                <span>(150 reviews)</span>
+            </div>
+            <p class="stock-availability" id="stock-availability">In Stock</p>
+
+            <div class="variant-selectors">
+                <div class="selector">
+                    <label for="size">Size:</label>
+                    <select id="size">
+                        <option value="s">S</option>
+                        <option value="m" selected>M</option>
+                        <option value="l">L</option>
+                        <option value="xl">XL</option>
+                    </select>
+                </div>
+                <div class="selector">
+                    <label for="color">Color:</label>
+                    <select id="color">
+                        <option value="red">Red</option>
+                        <option value="blue" selected>Blue</option>
+                        <option value="black">Black</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="quantity-selector">
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" value="1" min="1">
+            </div>
+
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+    </main>
+
+    <!-- Product Description and Specifications Tabs -->
+    <section class="product-tabs container">
+        <div class="tab-buttons">
+            <button class="tab-button active" data-tab="description">Description</button>
+            <button class="tab-button" data-tab="specifications">Specifications</button>
+        </div>
+        <div class="tab-content">
+            <div id="description" class="tab-pane active">
+                <p>
+                    This stylish cotton t-shirt is perfect for everyday wear. Made from premium quality cotton, it offers superior comfort and breathability. Its classic fit and versatile design make it a staple in any wardrobe. Available in a range of colors and sizes to suit your style.
+                </p>
+                <p>
+                    Features: Soft fabric, durable stitching, crew neck, short sleeves. Machine washable.
+                </p>
+            </div>
+            <div id="specifications" class="tab-pane">
+                <ul>
+                    <li><strong>Material:</strong> 100% Premium Cotton</li>
+                    <li><strong>Fit:</strong> Classic Fit</li>
+                    <li><strong>Neckline:</strong> Crew Neck</li>
+                    <li><strong>Sleeves:</strong> Short Sleeves</li>
+                    <li><strong>Care Instructions:</strong> Machine wash cold, tumble dry low</li>
+                    <li><strong>Origin:</strong> Imported</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products Section -->
+    <section class="related-products container">
+        <h2>You Might Also Like</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="assets/fashion-store.jpg" alt="Related Product 1">
+                <h3>Casual Chinos</h3>
+                <p class="price">₹1599</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/sneaker-detail.jpg" alt="Related Product 2">
+                <h3>Comfortable Hoodie</h3>
+                <p class="price">₹2199</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/watch-detail.jpg" alt="Related Product 3">
+                <h3>Stylish Scarf</h3>
+                <p class="price">₹599</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/bag-detail.jpg" alt="Related Product 4">
+                <h3>Leather Belt</h3>
+                <p class="price">₹899</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Consistent with Previous Pages) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h3>Contact Us</h3>
+                    <p>123 Fashion Street, Style City</p>
+                    <p>Email: info@fashionhub.com</p>
+                    <p>Phone: +1 234 567 890</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FashionHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="theme.js"></script>
+    <script src="ui.js"></script>
+    <script src="page3.js"></script>
+</body>
+</html>
